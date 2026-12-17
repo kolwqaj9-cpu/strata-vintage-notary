@@ -2,7 +2,7 @@
  "schema": "STRATA_VINTAGE_MANIFEST_V1",
  "vintage_id": "2026-W51",
  "lock_date": "2026-12-17",
- "locked_at": "2026-12-17T10:57:27",
+ "locked_at": "2026-12-17T11:05:12",
  "n_leaves": 2382,
  "n_unique_entities": 2381,
  "n_families": 7,
@@ -55,7 +55,8 @@
     "status": "CALENDAR_ATTESTATION_PENDING_BITCOIN_CONFIRMATION"
    }
   },
-  "lib": "opentimestamps 0.5.0"
+  "lib": "opentimestamps 0.5.0",
+  "reused_existing_proofs": true
  },
  "privacy": {
   "plaintext_pii": false,

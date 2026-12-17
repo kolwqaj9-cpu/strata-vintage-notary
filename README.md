@@ -61,3 +61,26 @@ OpenFIGI composite FIGI 236/237 and GLEIF LEI 140/237 listed parents; CapEx expa
 
 Zero natural-person PII. Business-to-business research only; not a consumer report; not legal, insurance or audit advice.
 <!-- STRATA_V2_GUIDE_CARD:END -->
+
+## Ecosystem entry points (0.6.2)
+
+| Surface | Where |
+| --- | --- |
+| PyPI package | https://pypi.org/project/determinationdata-risk-desk/ (`determinationdata-risk-desk==0.6.2`) |
+| npm package | https://www.npmjs.com/package/@determinationdata/risk-desk (`@determinationdata/risk-desk@0.6.2`) |
+| GitHub Release | https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/tag/v0.6.2 |
+| Remote MCP (primary) | https://determinationdata.com/api/mcp |
+| Remote MCP (standby) | https://desk.determinationdata.com/api/mcp |
+| Machine surfaces | https://determinationdata.com/openapi.json · https://determinationdata.com/.well-known/mcp.json · https://determinationdata.com/llms.txt |
+| Live counters | https://determinationdata.com/api/v1/public-stats |
+| Developer landing | https://determinationdata.com/developers/oem-api-mcp.html |
+| Statutory data desk | https://determinationdata.com/statutory-data-desk.html |
+| Vintage audit (dilisights carrier traffic) | https://determinationdata.com/vintage-audit.html |
+| Distress index (state × segment slices) | https://determinationdata.com/issuer-distress-index.html |
+| Self-serve trial (reference-tagged) | https://determinationdata.com/oem.html?ref=github_readme#trial |
+| Registry listings | Glama · MCP registry · Smithery (see the Registry section below) |
+| Hugging Face datasets | https://huggingface.co/shjkv |
+| Zenodo DOI | 10.5281/zenodo.25285373 · 10.5281/zenodo.25310704 |
+
+Install pins in this README refer to the current release, 0.6.2. The 0.5.1 notes below are kept as
+historical context for the dual-live Remote MCP failover behaviour.

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use the Strata Vintage Notary commitments or the locked 2026-W51 vintage book, please cite this repository as below."
+type: dataset
+title: "Strata Vintage Notary — out-of-sample OpenTimestamps-anchored Merkle commitments of blind statutory signal books (vintage 2026-W51)"
+abstract: "Public, append-only audit trail proving when each out-of-sample ('vintage') blind-match book was locked. Contains no company names, no personal data, no EINs and no client identifiers: only salted SHA-256 blind tokens organised into a Merkle tree (2,382 leaves, 7 families, lock 2026-12-17T11:05:12), plus detached OpenTimestamps proofs from two independent calendars attested in Bitcoin block 980,508. A zero-dependency Python 3 verifier recomputes the Merkle root and checks the OTS commitments."
+version: "2026-W51"
+date-released: "2026-12-17"
+repository-code: "https://github.com/kolwqaj9-cpu/strata-vintage-notary"
+url: "https://determinationdata.com/vintage-audit.html"
+keywords:
+  - opentimestamps
+  - merkle-proof
+  - bitcoin
+  - notarisation
+  - public-records
+  - statutory-records
+  - blind-tokens
+  - vintage
+authors:
+  - name: "Strata Data LLC (dba Determination Data)"
+    alias: "kolwqaj9-cpu"
+references:
+  - type: report
+    title: "Orthogonal Statutory Contagion & Blind-Matched Corporate Distress Signals Across Fragmented Public Registries — Methodology Whitepaper V1.1 (2026-W51)"
+    url: "https://determinationdata.com/whitepaper.pdf"
+  - type: software
+    title: "Determination Data Risk Desk 0.6.1 (SDK, stdlib only)"
+    url: "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/tag/v0.6.1"
+  - type: dataset
+    title: "U.S. Listed Issuer Statutory Filing Index — 237 parent issuers (Vintage 2026-W51)"
+    url: "https://determinationdata.com/issuers/index.html"

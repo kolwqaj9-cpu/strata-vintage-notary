@@ -42,3 +42,22 @@ Bitcoin block attestation once the transaction confirms.
 
 * Committed: blind tokens (salted SHA-256), family ids, severity tier labels, tree root, timestamps.
 * Never committed: legal names, EINs, addresses, contacts, client queries, any production path.
+
+<!-- STRATA_V2_GUIDE_CARD:START -->
+## Strata Apex V2.0 — public data card (2026-12-17)
+
+| Surface | Where |
+|---|---|
+| Bitcoin-attested vintage lock | OpenTimestamps **Bitcoin block 980,508** (vintage `2026-W51`, Merkle root `fb509aa25dfcd0d27c5e7989ab0f427cb2268661273ae275de868149c98e2df5`) — https://determinationdata.com/vintage-audit.html |
+| 5-year point-in-time panel (Parquet) | `https://determinationdata.com/samples/strata_pit_panel_sample.parquet` — 14,220 parent-month rows (237 listed parents x 60 months, 2022-01..2026-12), INV_5 look-ahead violations = 0. Query over HTTPS with DuckDB: `SELECT * FROM read_parquet('https://determinationdata.com/samples/strata_pit_panel_sample.parquet') LIMIT 20;` |
+| Invariants certificate INV_1..INV_5 | `PASS` — sha256 `478828dd1317ca126a0f20ccb731f94b09811e384bd674187e50357c07f4f858` |
+| Machine contracts | OpenAPI 3.1.0 https://determinationdata.com/openapi.json (14 paths) · MCP manifest https://determinationdata.com/.well-known/mcp.json |
+| Corporate trial (3 free unlock units, work e-mail only) | https://determinationdata.com/oem.html?ref=oem_trial#trial |
+| Public stats | https://determinationdata.com/api/v1/public-stats |
+
+Headline V2.0 counts: 233 negative 8-K events (lead-time median 162 days, hazard ratio 0.909, 95% CI 0.615-1.344);
+OpenFIGI composite FIGI 236/237 and GLEIF LEI 140/237 listed parents; CapEx expansion radar 4,030 clean companies /
+7,332 signals from 9 public streams; Track B registry 2,101,011 high-risk records / 1,973,970 entities (18 sources).
+
+Zero natural-person PII. Business-to-business research only; not a consumer report; not legal, insurance or audit advice.
+<!-- STRATA_V2_GUIDE_CARD:END -->

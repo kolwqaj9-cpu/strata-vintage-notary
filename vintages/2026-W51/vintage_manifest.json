@@ -40,27 +40,47 @@
   "calendars": {
    "a": {
     "url": "https://a.pool.opentimestamps.org",
-    "bytes": 307,
-    "sha256": "18c6a3b3e4177c45f8c21d3bd2dc86caab6739c4c5b7420811b3eb13d70e4ae5",
+    "bytes": 1239,
+    "sha256": "900a9c0843a7ac1f75ac12af22a29acd697d96255300e533f1f0d3b6d17b0674",
     "roundtrip_ok": true,
-    "attestations": 1,
-    "status": "CALENDAR_ATTESTATION_PENDING_BITCOIN_CONFIRMATION"
+    "attestations": 2,
+    "status": "BITCOIN_BLOCK_ATTESTED",
+    "bitcoin_attestation_count": 1,
+    "bitcoin_block_height": 980508,
+    "bitcoin_block_heights": [
+     980508
+    ],
+    "attested_at": "2026-12-17T13:25:44"
    },
    "b": {
     "url": "https://b.pool.opentimestamps.org",
-    "bytes": 200,
-    "sha256": "0324eb92707c9855fa0e95f9032ac42f42aff48750571d4b3e55c67cfc7df1e4",
+    "bytes": 1167,
+    "sha256": "2d111e6b68ba70bd54190d1d3fd96119808d5de144cf39a5536efabe12bca730",
     "roundtrip_ok": true,
-    "attestations": 1,
-    "status": "CALENDAR_ATTESTATION_PENDING_BITCOIN_CONFIRMATION"
+    "attestations": 2,
+    "status": "BITCOIN_BLOCK_ATTESTED",
+    "bitcoin_attestation_count": 1,
+    "bitcoin_block_height": 980508,
+    "bitcoin_block_heights": [
+     980508
+    ],
+    "attested_at": "2026-12-17T13:25:46"
    }
   },
   "lib": "opentimestamps 0.5.0",
-  "reused_existing_proofs": true
+  "reused_existing_proofs": true,
+  "status": "BITCOIN_BLOCK_ATTESTED",
+  "bitcoin_block_height": 980508,
+  "bitcoin_block_heights": [
+   980508
+  ],
+  "bitcoin_attested_at": "2026-12-17T13:25:46",
+  "upgraded_by": "ots_watch.py (opentimestamps 0.5.0 library)"
  },
  "privacy": {
   "plaintext_pii": false,
   "plaintext_ein": false,
   "names_exported": false
- }
+ },
+ "ots_status": "BITCOIN_BLOCK_ATTESTED"
 }

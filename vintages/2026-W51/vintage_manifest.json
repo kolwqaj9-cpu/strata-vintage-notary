@@ -1,0 +1,65 @@
+{
+ "schema": "STRATA_VINTAGE_MANIFEST_V1",
+ "vintage_id": "2026-W51",
+ "lock_date": "2026-12-17",
+ "locked_at": "2026-12-17T10:57:27",
+ "n_leaves": 2382,
+ "n_unique_entities": 2381,
+ "n_families": 7,
+ "family_leaf_counts": {
+  "EMB_R4001": 280,
+  "EMB_R4002": 260,
+  "EMB_R4003": 15,
+  "MT_T1_SUPPLY_CHAIN": 500,
+  "MT_T2_POWER_INFRA": 327,
+  "MT_T3_CRE_CLIFF": 500,
+  "MT_T4_BIO_PATENT": 500
+ },
+ "leaf_canonical_form": "{vintage_id}|{family_id}|{blind_uid_sha256}|{severity_tier}",
+ "leaf_hash": "sha256(leaf_str)",
+ "node_hash": "sha256(left_bytes||right_bytes); odd layer duplicates last node",
+ "merkle_root_sha256": "fb509aa25dfcd0d27c5e7989ab0f427cb2268661273ae275de868149c98e2df5",
+ "k05_legacy_token_normalisation": "sha256('STRATA_APEX_K05_NORM_V1|' + family_id + '|' + legacy_32hex_token)",
+ "source_packets": {
+  "K04": [
+   "P1_DIP_RESTRUCTURING",
+   "P2_CPA_AUDIT",
+   "P3_SURETY_WORKCOMP_MGA",
+   "P4_HEALTHCARE_ENV_MGA",
+   "P5_QUANT_CROSSBORDER_LEI"
+  ],
+  "K05": [
+   "P6_SUPPLY_CHAIN_CUSTOMS",
+   "P7_POWER_GRID_INFRA_PE",
+   "P8_CRE_PREFORECLOSURE",
+   "P9_BIOPHARMA_HARDTECH_BD"
+  ]
+ },
+ "ots": {
+  "root_hex": "fb509aa25dfcd0d27c5e7989ab0f427cb2268661273ae275de868149c98e2df5",
+  "calendars": {
+   "a": {
+    "url": "https://a.pool.opentimestamps.org",
+    "bytes": 307,
+    "sha256": "18c6a3b3e4177c45f8c21d3bd2dc86caab6739c4c5b7420811b3eb13d70e4ae5",
+    "roundtrip_ok": true,
+    "attestations": 1,
+    "status": "CALENDAR_ATTESTATION_PENDING_BITCOIN_CONFIRMATION"
+   },
+   "b": {
+    "url": "https://b.pool.opentimestamps.org",
+    "bytes": 200,
+    "sha256": "0324eb92707c9855fa0e95f9032ac42f42aff48750571d4b3e55c67cfc7df1e4",
+    "roundtrip_ok": true,
+    "attestations": 1,
+    "status": "CALENDAR_ATTESTATION_PENDING_BITCOIN_CONFIRMATION"
+   }
+  },
+  "lib": "opentimestamps 0.5.0"
+ },
+ "privacy": {
+  "plaintext_pii": false,
+  "plaintext_ein": false,
+  "names_exported": false
+ }
+}

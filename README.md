@@ -1,3 +1,7 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kolwqaj9-cpu/strata-vintage-notary/blob/main/colab.ipynb)
+[![Dataset Page](https://img.shields.io/badge/dataset-page-1f4e79)](https://kolwqaj9-cpu.github.io/strata-vintage-notary/)
+[![Schema.org Dataset](https://img.shields.io/badge/schema.org-Dataset-0f7a3d)](https://raw.githubusercontent.com/kolwqaj9-cpu/strata-vintage-notary/main/dataset.jsonld)
+
 # Strata Vintage Notary — out-of-sample timestamp commitments
 
 <!-- WHOP_INSTANT_CARD_START -->

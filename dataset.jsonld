@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Out-of-sample vintage notary: SHA-256 Merkle roots + OpenTimestamps proofs (zero PII)",
+  "alternateName": "strata-vintage-notary",
+  "description": "Out-of-sample vintage notary: SHA-256 Merkle roots + OpenTimestamps proofs (zero PII)",
+  "url": "https://kolwqaj9-cpu.github.io/strata-vintage-notary/",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "Strata Data LLC",
+    "url": "https://determinationdata.com"
+  },
+  "variableMeasured": [
+    "vintage_id",
+    "merkle_root",
+    "timestamp",
+    "record_count"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "29",
+      "priceCurrency": "USD",
+      "url": "https://whop.com/determinationdata-com/dd-single-evidence-29-statutory-risk-single-evidence-record"
+    },
+    {
+      "@type": "Offer",
+      "price": "149",
+      "priceCurrency": "USD",
+      "url": "https://whop.com/determinationdata-com/dd-prop-tax-cohort-comps-149-commercial-property-tax-cohort-comps"
+    }
+  ]
+}
